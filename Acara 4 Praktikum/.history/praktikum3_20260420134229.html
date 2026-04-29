@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width,
+initial-scale=1.0">
+ <title>Document</title>
+</head>
+<body>
+ <p id="teks">Belajar DOM itu seru!</p>
+ <button onclick="ubahStyle()">Ubah Style</button>
+
+ <script>
+ function ubahStyle() {
+ let el = document.getElementById("teks"); el.style.color = "blue";
+el.style.fontSize = "25px";
+ }
+ </script>
+</body>
+</html>

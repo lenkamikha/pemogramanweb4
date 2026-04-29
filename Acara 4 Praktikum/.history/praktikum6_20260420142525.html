@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List</title>
+</head>
+<body>
+    <h2>To Do List</h2>
+    <input type="'text" id="taskinput" placeholder="Masukan tugas">
+     <button onclick="edit()">EDIT</button>
+    <button onclick="tambahTask()">Tambah</button>
+    <ul id="list"></ul>
+    <script>
+        function tambahTask() {
+            let input = document.getElementById("taskinput"); let task = input.value 
+            if (task=="")return;
+            let li = document.createElement("li");
+            li.innerHTML = task + " <button onclick='hapusTask(this)'>Hapus</button>";
+            document.getElementById("list").appendChild(li); input.value = "";
+        }
+
+         function edit() {
+            let taskinput = document.getElementById("taskinput").value;
+            document.getElementById("output").innerHTML = "Halo " + nama;
+        }
+
+
+        
+        function hapusTask(btn) {
+             btn.parentElement.remove();
+        }
+
+    </script>
+</body>
+</html>

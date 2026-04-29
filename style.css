@@ -1,0 +1,13 @@
+h1 {
+    color: brown;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+body {
+    background-color: bisque;
+}
+
+.container {
+    background-color: white;
+    height: 50px;
+}
